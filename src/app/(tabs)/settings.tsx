@@ -11,6 +11,7 @@ import { LogoutButton } from '@/components/features/auth/LogoutButton';
 import {
   AlertTriangle,
   Battery,
+  BellRing,
   ChevronRight,
   Globe,
   Info,
@@ -143,6 +144,16 @@ export default function SettingsScreen() {
               </TouchableOpacity>
             ) : null}
           </View>
+
+          {role === 'MEMBER' && (
+            <TouchableOpacity onPress={() => router.push('/reminders')} activeOpacity={0.75}
+              className="flex-row items-center border-t border-slate-100 px-4 py-4">
+              <View className="mr-3 rounded-xl bg-blue-50 p-2.5"><BellRing size={20} color={THEME.colors.primary} /></View>
+              <View className="flex-1"><Text className="text-sm font-bold text-[#132A42]">{t('reminders:title')}</Text>
+                <Text className="mt-1 text-xs text-[#52697D]">{t('reminders:settingsSubtitle')}</Text></View>
+              <ChevronRight size={18} color="#94A3B8" />
+            </TouchableOpacity>
+          )}
 
           {/* Ngôn ngữ */}
           <View className="px-4 py-3.5 border-t border-slate-100">

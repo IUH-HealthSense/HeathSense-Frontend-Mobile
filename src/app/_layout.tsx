@@ -16,6 +16,7 @@ import { THEME } from '@/constants/theme';
 import { EmergencyAlertOverlay } from '@/components/features/emergency/EmergencyAlertOverlay';
 import { ActiveWorkoutBanner } from '@/components/features/workout/ActiveWorkoutBanner';
 import { AppErrorBoundary } from '@/components/ui/AppErrorBoundary';
+import { ReminderSync } from '@/components/features/reminders/ReminderSync';
 import '@/services/notifee-management/notifeeForegroundService';
 import '@/global.css';
 import '@/i18n';
@@ -118,6 +119,7 @@ export default function RootLayout() {
                   </Stack>
                   <ActiveWorkoutBanner />
                   <EmergencyAlertOverlay />
+                  <ReminderSync />
                 </View>
               </AppErrorBoundary>
             </BLEProvider>

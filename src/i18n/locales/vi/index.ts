@@ -7,5 +7,6 @@ import nutrition from './nutrition.json';
 import workout from './workout.json';
 import settings from './settings.json';
 import profile from './profile.json';
+import reminders from './reminders.json';
 
-export default { common, auth, health, consultation, credits, nutrition, workout, settings, profile };
+export default { common, auth, health, consultation, credits, nutrition, workout, settings, profile, reminders };
