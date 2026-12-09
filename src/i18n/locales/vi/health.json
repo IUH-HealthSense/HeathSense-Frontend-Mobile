@@ -480,7 +480,9 @@
     "invalidPresignedUrl": "Presigned URL trả về không hợp lệ.",
     "uploadFailed": "Upload file lên S3 thất bại với mã HTTP: {{status}}. Chi tiết: {{detail}}",
     "analysisTimeout": "Quá thời gian chờ AI phân tích (Timeout).",
-    "analysisFailed": "Backend báo lỗi phân tích AI thất bại.",
+    "analysisFailed": "Dữ liệu đo không hợp lệ để phân tích. Vui lòng thử đo lại.",
+    "analysisPoorSignal": "Tín hiệu PPG chưa đạt chất lượng (có thể do cử động tay). Vui lòng đo lại.",
+    "analysisSystemError": "Hệ thống phân tích đang tạm gián đoạn. Bản đo đã được lưu tạm trên máy để bạn thử tải lên lại.",
     "pending": {
       "titleSingle": "Có 1 bản đo AFib 72s đang lưu tạm trên máy",
       "titleMultiple": "Có {{count}} bản đo AFib 72s đang lưu tạm trên máy",
