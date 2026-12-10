@@ -183,7 +183,14 @@ export const uploadPpgRecord = async (
         void queryClient.invalidateQueries({ queryKey: [QUERY_KEYS.HEALTH_HISTORY_BY_DATE] });
 
         if (recordResponse.status === 'FAILED') {
-            throw new PpgAnalysisRejectedError(i18n.t('health:ppg.analysisFailed'));
+            if (recordResponse.failureCode === 'POOR_SIGNAL') {
+                throw new PpgAnalysisRejectedError(i18n.t('health:ppg.analysisPoorSignal'));
+            }
+            if (recordResponse.failureCode === 'INVALID_DATA') {
+                throw new PpgAnalysisRejectedError(i18n.t('health:ppg.analysisFailed'));
+            }
+            // SYSTEM_ERROR hoặc không có mã lỗi: ném lỗi thường để giữ file CSV trong pendingPpgStore cho phép thử lại
+            throw new Error(i18n.t('health:ppg.analysisSystemError'));
         }
 
         return recordResponse;

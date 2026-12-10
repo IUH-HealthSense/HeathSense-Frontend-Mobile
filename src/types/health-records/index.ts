@@ -18,6 +18,8 @@ export type PredictionLabel = 'NORMAL' | 'AFIB' | 'AFIB_SUSPECTED' | 'UNCERTAIN'
 
 export type RecordStatus = 'PENDING_UPLOAD' | 'PROCESSING' | 'PENDING_ANALYSIS' | 'COMPLETED' | 'FAILED';
 
+export type RecordFailureCode = 'POOR_SIGNAL' | 'INVALID_DATA' | 'SYSTEM_ERROR';
+
 /** Một cửa sổ 30 giây do AI Service phân tích (thời gian tính từ sau 2 giây đầu bị bỏ). */
 export interface AnalysisWindow {
   index: number;
@@ -123,6 +125,7 @@ export interface HealthRecordResponse {
   fileName: string;
   fileSize?: number | null;
   status: RecordStatus;
+  failureCode?: RecordFailureCode | null;
   predictionLabel?: PredictionLabel | null;
   confidence?: number | null;
   modelVersion?: string | null;

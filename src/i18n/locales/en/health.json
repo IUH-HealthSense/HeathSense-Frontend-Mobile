@@ -480,7 +480,9 @@
     "invalidPresignedUrl": "The returned presigned URL is invalid.",
     "uploadFailed": "Upload to S3 failed with HTTP status {{status}}. Details: {{detail}}",
     "analysisTimeout": "Timed out waiting for AI analysis.",
-    "analysisFailed": "The server reported that AI analysis failed.",
+    "analysisFailed": "The recorded data could not be analyzed. Please measure again.",
+    "analysisPoorSignal": "PPG signal quality was too low (possibly due to movement). Please measure again.",
+    "analysisSystemError": "The analysis service is temporarily unavailable. Your recording has been saved on this device so you can retry later.",
     "pending": {
       "titleSingle": "1 saved 72s AFib recording waiting to upload",
       "titleMultiple": "{{count}} saved 72s AFib recordings waiting to upload",
