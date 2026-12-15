@@ -11,7 +11,7 @@ export async function reminderPermissions(request = false) {
   const settings = request ? await notifee.requestPermission() : await notifee.getNotificationSettings();
   const channel = Platform.OS === 'android' ? await notifee.getChannel(REMINDER_CHANNEL) : null;
   return { allowed: settings.authorizationStatus >= AuthorizationStatus.AUTHORIZED && !channel?.blocked,
-    exact: Platform.OS !== 'android' || settings.android.alarm === AndroidNotificationSetting.ENABLED };
+    exact: Platform.OS !== 'android' || settings.android?.alarm === AndroidNotificationSetting.ENABLED };
 }
 async function channel() {
   if (Platform.OS === 'ios') await notifee.setNotificationCategories([{ id: 'hs-reminder', actions: [

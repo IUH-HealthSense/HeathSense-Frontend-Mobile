@@ -1,3 +1,3 @@
-import './src/services/reminders/reminderBackground';
 import 'expo-router/entry';
+import './src/services/reminders/reminderBackground';
 
