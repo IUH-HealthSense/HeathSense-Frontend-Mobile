@@ -1,7 +1,6 @@
 import { NativeModules, Platform } from 'react-native';
 
-// Register at top-level after expo-router/entry so Metro runtime initializes first,
-// while Android quick actions still work when the UI process is closed.
+// Register Notifee background event handler safely from root layout.
 // Lazy-load reminderRuntime inside the callback to avoid eager MMKV/i18n/axios startup side effects.
 if (Platform.OS !== 'web' && NativeModules.NotifeeApiModule != null) {
   try {

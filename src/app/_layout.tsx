@@ -18,6 +18,7 @@ import { ActiveWorkoutBanner } from '@/components/features/workout/ActiveWorkout
 import { AppErrorBoundary } from '@/components/ui/AppErrorBoundary';
 import { ReminderSync } from '@/components/features/reminders/ReminderSync';
 import '@/services/notifee-management/notifeeForegroundService';
+import '@/services/reminders/reminderBackground';
 import '@/global.css';
 import '@/i18n';
 

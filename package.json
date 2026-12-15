@@ -1,6 +1,6 @@
 {
   "name": "heathsence-frotend-mobile",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "version": "1.0.0",
   "dependencies": {
     "@gluestack-ui/core": "^5.0.0-alpha.0",
